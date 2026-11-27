@@ -1,0 +1,12 @@
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+*~
+*.log
+.claude/
+
+# banco local de teste
+analytics.db*
+/data/

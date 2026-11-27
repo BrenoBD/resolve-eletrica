@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Resolve Elétrica">
+  <defs>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#rg)"/>
+  <path d="M35.5 9 15 35.5h13.2L24.8 55 45 28.6H31.8z" fill="#fff"/>
+  <circle cx="47.5" cy="47.5" r="11.5" fill="#F97316" stroke="#fff" stroke-width="3"/>
+  <path d="m42.3 47.8 3.6 3.6 6.6-7.2" fill="none" stroke="#0F172A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
